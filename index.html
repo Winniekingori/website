@@ -1,0 +1,106 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MaryWinnie Kingori | UI/UX Designer · Frontend Developer</title>
+<style>
+:root{--navy:#080b3d;--purple:#6b20e8;--pink:#ef18c4;--orange:#ff9d28;--ink:#11143f;--muted:#62657f;--bg:#fbfbff;--line:#e7e6f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.55 Arial,sans-serif;color:var(--ink);background:var(--bg)}a{text-decoration:none;color:inherit}.wrap{width:min(1180px,calc(100% - 32px));margin:auto}h1,h2,h3{font-family:Arial,sans-serif;letter-spacing:-2px}
+header{position:fixed;z-index:20;inset:0 0 auto;background:#080b3dee;color:#fff;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff18}.nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:19px;font-weight:800}.mark{font-size:25px;margin-right:8px;background:linear-gradient(90deg,#f31bc0,#ffae2c);-webkit-background-clip:text;color:transparent}.links{display:flex;align-items:center;gap:25px;font-size:14px;font-weight:700}.links a:hover{color:#ffad2b}.cv{padding:10px 17px;border-radius:11px;background:linear-gradient(90deg,#ed19c3,#ffab28)}.menu{display:none;background:none;border:0;color:#fff;font-size:25px}
+.hero{min-height:570px;padding:125px 0 48px;color:#fff;position:relative;overflow:hidden;background:radial-gradient(circle at 80% 60%,#e51abf88,transparent 23%),radial-gradient(circle at 95% 5%,#ff9c2c66,transparent 18%),linear-gradient(120deg,#080b3d,#0c1053 48%,#2a0d72)}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;position:relative;z-index:2}.pill{display:inline-block;border:1px solid #d82be5;background:#7a20bd55;padding:8px 15px;border-radius:999px;font-size:14px;font-weight:700}.hero h1{font-size:clamp(48px,6vw,78px);line-height:.98;margin:18px 0}.grad{background:linear-gradient(90deg,#d82cf0,#ff6b99,#ff9e2b);-webkit-background-clip:text;color:transparent}.hero p{font-size:18px;color:#e7e8ff;max-width:660px}.buttons{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:12px 19px;border:1px solid #fff;border-radius:11px;font-weight:800}.primary{border:0;background:linear-gradient(90deg,#ed00c5,#ff9f26);box-shadow:0 10px 25px #ef16c533}.techbar{display:flex;flex-wrap:wrap;margin-top:20px;border:1px solid #ffffff22;background:#ffffff0c;border-radius:11px;width:max-content;max-width:100%;overflow:hidden}.tech{padding:9px 12px;font-size:12px;font-weight:700}.tech i{display:inline-block;width:8px;height:8px;border-radius:2px;background:#ef20c4;margin-right:6px}.tech:nth-child(2)i{background:#2ad7e8}.tech:nth-child(3)i{background:#ffce2f}.tech:nth-child(4)i{background:#35d7a5}.tech:nth-child(5)i{background:#9b6cff}.tech:nth-child(6)i{background:#42c7f5}
+.photo{height:470px;display:flex;align-items:end;justify-content:center;position:relative}.photo:before{content:"";position:absolute;width:430px;height:390px;border-radius:45%;background:linear-gradient(140deg,#ef1cc2,#6326eb 55%,#ff9e29);transform:rotate(-8deg);box-shadow:0 0 70px #e51abf55}.photo:after{content:"";position:absolute;width:430px;height:390px;border-radius:50%;background:#ff20b9;filter:blur(50px);opacity:.25}.photo img{position:relative;z-index:2;width:385px;height:470px;object-fit:cover;object-position:center top;border-radius:190px 190px 25px 25px;filter:drop-shadow(0 20px 25px #0006)}.stat{position:absolute;z-index:3;right:0;bottom:55px;background:#100c4dcc;border:1px solid #ffffff55;border-radius:14px;padding:11px 16px}.stat strong{display:block;font-size:30px}.stat span{font-size:11px;color:#ddd}.spark{position:absolute;z-index:3;right:16%;top:10%;font-size:42px;color:#ffad2c}
+section{padding:48px 0}.head{text-align:center;margin-bottom:27px}.kicker{text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800;color:var(--purple)}h2{font-size:clamp(34px,4vw,48px);margin:4px 0}.head p{color:var(--muted);margin:0}.projects{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.project{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 7px 25px #15184c0d;transition:.2s}.project:hover{transform:translateY(-4px)}.cover{height:170px;display:flex;align-items:center;justify-content:center}.c1{background:linear-gradient(135deg,#ffc85d,#ff7d9c)}.c2{background:linear-gradient(135deg,#b579ff,#ffa7dc)}.c3{background:linear-gradient(135deg,#60deca,#b7efd9)}.c4{background:linear-gradient(135deg,#d8bfff,#eee0ff)}.mock{width:80%;height:70%;background:#fff;border-radius:8px;padding:9px;box-shadow:0 10px 20px #0002}.line{height:7px;background:#e9e9ef;border-radius:5px;margin:6px 0}.short{width:48%}.mockbox{height:45px;background:#edf0ff;border-radius:6px;margin-top:8px}.body{padding:14px}.body h3{font-size:18px;margin:0}.body p{font-size:12px;color:var(--muted);margin:3px 0 10px}.tag{font-size:10px;padding:4px 7px;background:#f0e8ff;color:#5420c4;border-radius:99px;font-weight:800}.arrow{float:right;background:linear-gradient(135deg,#6519e9,#ed18ba);color:#fff;border-radius:50%;width:27px;height:27px;text-align:center;line-height:27px}
+.info{display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}.about{background:linear-gradient(135deg,#fff0fb,#f5edff);border-left:4px solid var(--pink)}.skills{background:linear-gradient(135deg,#f0f4ff,#fff)}.experience{background:linear-gradient(135deg,#fff8fb,#fff0fa)}.card h3{font-size:20px;margin:0 0 9px}.card p{font-size:12px;color:var(--muted)}.skillrow{font-size:11px;margin:8px 0}.label{display:inline-block;min-width:80px;padding:5px 8px;background:#eee5ff;border-radius:99px;color:#4d1ec1;font-weight:800;margin-right:6px}.exp{border-left:2px solid #ce34e2;padding-left:13px;margin:9px 0;position:relative;font-size:11px}.exp:before{content:"";position:absolute;width:7px;height:7px;background:#9d28e8;border-radius:50%;left:-5px;top:5px}.exp small{float:right;color:var(--muted)}.exp p{margin:2px 0;font-size:10px}.process{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px}.step b{color:#ef1dbb}.step h3{font-size:18px;margin:5px 0}.step p{font-size:11px;color:var(--muted)}
+.contact{background:linear-gradient(110deg,#080b3d,#26106d);color:#fff;text-align:center}.contact h2{font-size:clamp(35px,5vw,58px)}.contact p{max-width:600px;margin:10px auto 22px;color:#ddd}.contact .btn{color:#fff}footer{background:#080b3d;color:#9c9db9;border-top:1px solid #ffffff18;padding:20px 0;font-size:12px}.foot{display:flex;justify-content:space-between}.social{display:flex;gap:17px}
+.projects-six{grid-template-columns:repeat(3,1fr)}.figma-cover,.live-cover{height:205px;position:relative;overflow:hidden}.figma-cover{display:flex;align-items:center;justify-content:center}.figma-cover em,.live-cover span{position:absolute;top:12px;right:12px;background:#080b3dcc;color:#fff;padding:5px 8px;border-radius:999px;font-size:9px;font-style:normal;font-weight:800;letter-spacing:1px}.f1{background:linear-gradient(135deg,#ffb34a,#ff5c93)}.f2{background:linear-gradient(135deg,#6940e8,#b92ce4)}.f3{background:linear-gradient(135deg,#ff9acb,#ff4b73)}.figma-ui,.dashboard-ui,.insta-ui{width:75%;height:72%;background:#fff;border-radius:9px;padding:13px;color:#17143d;box-shadow:0 15px 28px #0003}.figma-ui span,.dashboard-ui span,.insta-ui span{font-size:10px;font-weight:800}.figma-ui b{display:block;font-size:17px;margin-top:13px}.ui-row{display:flex;gap:7px;margin-top:17px}.ui-row i{height:40px;flex:1;background:#f0e9ff;border-radius:6px}.dash-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:15px}.dash-grid i{height:38px;border-radius:6px;background:#edf0ff}.dash-grid i:nth-child(2){background:#dff8ef}.dash-grid i:nth-child(3){background:#fff0e0}.insta-circles{display:flex;gap:7px;margin-top:13px}.insta-circles i{width:28px;height:28px;border-radius:50%;background:#ffd0e4}.insta-circles i:nth-child(2){background:#ff9dba}.insta-circles i:nth-child(3){background:#d5b4ff}.insta-circles i:nth-child(4){background:#ffd56e}.insta-post{height:65px;margin-top:10px;background:linear-gradient(135deg,#ff6c99,#ffd070);border-radius:7px}.live-cover{background-size:cover;background-position:top center;background-color:#e9e7f4}.live-cover:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#080b3d88)}.live-cover span{z-index:2;left:12px;right:auto;background:#ef18c4}.projects-six .body{min-height:137px}@media(max-width:1000px){.projects-six{grid-template-columns:1fr 1fr}}@media(max-width:720px){.projects-six{grid-template-columns:1fr}}@media(max-width:1000px){.projects{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr 1fr}.experience{grid-column:1/-1}}
+@media(max-width:720px){.links{display:none}.menu{display:block}.hero-grid{grid-template-columns:1fr}.photo{height:390px;margin-top:10px}.photo img{width:300px;height:390px}.photo:before{width:330px;height:320px}.projects,.info,.process{grid-template-columns:1fr}.experience{grid-column:auto}.hero h1{font-size:48px}.techbar{width:100%}.foot{display:block}.social{margin-top:8px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav class="nav">
+<a class="brand" href="#home"><span class="mark">MW</span>MaryWinnie Kingori</a>
+<div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a class="cv" href="mailto:kingoriwinnie3@gmail.com?subject=CV%20Request">↓ Download CV</a></div>
+<button class="menu">☰</button>
+</nav></div></header>
+
+<section id="home" class="hero"><div class="wrap hero-grid">
+<div><div class="pill">&lt;/&gt; &nbsp; UI/UX Designer • Frontend Developer</div>
+<h1>Hi, I'm <span class="grad">MaryWinnie Kingori</span></h1>
+<p>I design intuitive digital experiences and build responsive, accessible interfaces that turn ideas into useful products.</p>
+<div class="buttons"><a class="btn primary" href="#work">View My Work →</a><a class="btn" href="#contact">Let's Connect ↗</a></div>
+<div class="techbar"><span class="tech"><i></i>Figma</span><span class="tech"><i></i>React</span><span class="tech"><i></i>JavaScript</span><span class="tech"><i></i>Tailwind</span><span class="tech"><i></i>Node.js</span><span class="tech"><i></i>Flutter</span></div></div>
+<div class="photo"><span class="spark">✦</span><img src="marywinnie-profile.png" alt="MaryWinnie Kingori"><div class="stat"><strong>40+</strong><span>Product screens designed</span></div></div>
+</div></section>
+
+<section id="work"><div class="wrap"><div class="head"><div class="kicker">Selected Work</div><h2>Featured Projects</h2><p>A mix of UI/UX case work and live products I've designed and built.</p></div><div class="projects projects-six">
+<article class="project"><div class="cover figma-cover f1"><div class="figma-ui"><span>Safari Bookings</span><b>Explore • Book • Travel</b><div class="ui-row"><i></i><i></i><i></i></div></div><em>FIGMA</em></div><div class="body"><a class="arrow" href="https://www.figma.com/design/dzOBL5lFTfpYrsrrt41IOK/Safari-Bookings-High-fidelity-wireframes?node-id=1-1025&t=Th2QrRSqkB5tGRU7-0" target="_blank">↗</a><h3>Safari Bookings</h3><p>High-fidelity tourism booking experience with responsive screens and user-focused flows.</p><span class="tag">UI/UX</span> <span class="tag">Figma</span> <span class="tag">Prototype</span></div></article>
+<article class="project"><div class="cover figma-cover f2"><div class="dashboard-ui"><span>ADMIN DASHBOARD</span><div class="dash-grid"><i></i><i></i><i></i><i></i></div></div><em>FIGMA</em></div><div class="body"><a class="arrow" href="https://www.figma.com/design/wKtItFlUxXrnfZbs9cziYT/ADMIN-DASHBOARD?node-id=0-1&p=f&t=fwwABvRvy4BNdpSr-0" target="_blank">↗</a><h3>Admin Dashboard</h3><p>Dashboard concept for managing products, analytics, services and operational data.</p><span class="tag">Dashboard</span> <span class="tag">Figma</span></div></article>
+<article class="project"><div class="cover figma-cover f3"><div class="insta-ui"><span>Instagram</span><div class="insta-circles"><i></i><i></i><i></i><i></i></div><div class="insta-post"></div></div><em>FIGMA</em></div><div class="body"><a class="arrow" href="https://www.figma.com/design/MQu8FwGtkR9d3VIJKDxwUg/first-project-insta-clone-?node-id=0-286&p=f&t=gG2jcqtAj3HC6anN-0" target="_blank">↗</a><h3>Instagram Clone</h3><p>Interface study exploring visual hierarchy, spacing, components and responsive layouts.</p><span class="tag">UI Design</span> <span class="tag">Figma</span></div></article>
+<article class="project"><div class="live-cover" style="background-image:url('https://image.thum.io/get/width/1200/crop/700/noanimate/https://kalboadventures.co.ke/')"><span>LIVE PROJECT</span></div><div class="body"><a class="arrow" href="https://kalboadventures.co.ke/" target="_blank">↗</a><h3>Kalbo Adventures</h3><p>Responsive tourism website focused on safari discovery, packages and booking journeys.</p><span class="tag">Frontend</span> <span class="tag">UI/UX</span></div></article>
+<article class="project"><div class="live-cover" style="background-image:url('https://image.thum.io/get/width/1200/crop/700/noanimate/https://mindfulsolutionswa.com/')"><span>LIVE PROJECT</span></div><div class="body"><a class="arrow" href="https://mindfulsolutionswa.com/" target="_blank">↗</a><h3>Mindful Solutions</h3><p>Professional therapy and training website with service discovery and course-focused content.</p><span class="tag">Web Design</span> <span class="tag">Frontend</span></div></article>
+<article class="project"><div class="live-cover" style="background-image:url('https://image.thum.io/get/width/1200/crop/700/noanimate/https://nursingelites.com/')"><span>LIVE PROJECT</span></div><div class="body"><a class="arrow" href="https://nursingelites.com/" target="_blank">↗</a><h3>Nursingelites</h3><p>Nursing education platform supporting exam preparation, practice resources and learner progress.</p><span class="tag">Web Design</span> <span class="tag">Frontend</span></div></article>
+</div></div></section>
+
+<section id="about"><div class="wrap"><div class="info">
+<div class="card about"><h3>◉ About Me</h3><p>I'm a passionate UI/UX Designer and Frontend Developer focused on creating user-centered digital experiences. I love solving problems through design, writing clean and efficient code, and building products that make a real impact.</p></div>
+<div class="card skills" id="skills"><h3>⚒ Skills & Toolkit</h3><div class="skillrow"><span class="label">Design</span> Figma, Canva, Adobe Suite, Webflow</div><div class="skillrow"><span class="label">Frontend</span> HTML, CSS, JavaScript, React, Tailwind</div><div class="skillrow"><span class="label">Backend</span> Node.js, PHP, Laravel, Python, Django</div><div class="skillrow"><span class="label">Mobile</span> Flutter, Kotlin</div><div class="skillrow"><span class="label">Tools</span> Git, WordPress, Agile</div></div>
+<div class="card experience" id="experience"><h3>▣ Experience</h3>
+<div class="exp"><b>UI/UX Design Consultant, Ubongo Africa</b><small>05/2026 — Present</small><p>Led booking and admin UX/UI; created 40+ responsive screens.</p></div>
+<div class="exp"><b>Frontend Developer, Kalbo Adventures</b><small>08/2025 — 11/2025</small><p>Developed responsive tourism interfaces and improved performance.</p></div>
+<div class="exp"><b>UI/UX Designer & Frontend Lead, FleekDevelopers</b><small>02/2024 — 10/2025</small><p>Improved page performance by 60% and translated Figma designs into production interfaces.</p></div>
+<div class="exp"><b>Frontend Developer, Cytek Solar</b><small>08/2023 — 12/2023</small><p>Created an IoT device tracking system for clients.</p></div>
+<div class="exp"><b>UI/UX Designer & Frontend Lead, Mawingu Networks</b><small>08/2021 — 02/2022</small><p>Redesigned website pages, email templates and internal tools.</p></div>
+</div></div></div></section>
+
+<section><div class="wrap"><div class="head"><div class="kicker">My Process</div><h2>How I turn ideas into products</h2></div><div class="process">
+<div class="step"><b>01</b><h3>Understand</h3><p>Research users, goals and the problem space.</p></div><div class="step"><b>02</b><h3>Structure</h3><p>Map journeys, flows and information architecture.</p></div><div class="step"><b>03</b><h3>Design</h3><p>Create wireframes, prototypes and scalable UI systems.</p></div><div class="step"><b>04</b><h3>Build</h3><p>Translate designs into responsive frontend experiences.</p></div>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="wrap"><div class="kicker" style="color:#ffae2c">Let's work together</div><h2>Have a product idea<br>or an opportunity?</h2><p>I'm open to frontend, UI/UX and product design opportunities, as well as selected freelance collaborations.</p><div class="buttons" style="justify-content:center"><a class="btn primary" href="mailto:kingoriwinnie3@gmail.com">Email Me ↗</a><a class="btn" href="https://wa.me/254718291873" target="_blank">WhatsApp</a><a class="btn" href="https://www.linkedin.com/in/mary-kingori-a0b1483b1/" target="_blank">LinkedIn ↗</a><a class="btn" href="https://github.com/Winniekingori" target="_blank">GitHub ↗</a></div></div></section>
+
+<footer><div class="wrap foot"><span>© 2026 MaryWinnie Kingori</span><span class="social"><a href="mailto:kingoriwinnie3@gmail.com">Email</a> <a href="https://www.linkedin.com/in/mary-kingori-a0b1483b1/">LinkedIn</a> <a href="https://github.com/Winniekingori">GitHub</a></span></div></footer>
+<script>
+const menu=document.querySelector('.menu'),links=document.querySelector('.links');
+menu.onclick=()=>{links.style.display=links.style.display==='flex'?'none':'flex';links.style.position='absolute';links.style.top='70px';links.style.left='0';links.style.right='0';links.style.padding='18px';links.style.background='#080b3d';links.style.flexDirection='column'};
+</script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body></html>
